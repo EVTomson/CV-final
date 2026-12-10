@@ -1,0 +1,43 @@
+{
+    "author_name": "Erkko Villem Tomson",
+    "andmed_list":[
+        "Telefon: 53478007",
+        "E-post: erkkovillem@gmail.com",
+        "Elukoht: Kohila, Raplamaa",
+        "Vanus: 21 aastat"
+    ],
+    "tutvustus_text": 
+        "Õpin Tallinna Tehnikakõrgkoolis masinaehituse Teisel kursusel. Otsin tööd 1-2 päevaks nädalas, et kooli kõrvalt lisa teenida. Ei karda füüsilist tööd. Tööaegade suhtes olen paindlik. Olen töökas, kiire õppija ning kohusetundlik.",
+    "haridus_ja_töökogemus":{
+        "haridus":[
+            "Kohila Gümnaasium 2012-2024",
+            "Eesti kaitsevägi 2024-2025",
+            "Tallinna Tehnikakõrgkool 2025-"
+        ],
+        "töökogemus":[
+            "Eimur OÜ - ehitusabiline",
+            "TK Katused OÜ - ehitusabiline",
+            "Contractor OÜ - CNC-pingi operaator"
+        ]
+    },
+    "lisakvalifikatsioonid":{
+        "juhiload":[
+            "B-kategooria 2023-",
+            "C-kategooria 2024-",
+            "A2-kategooria 2026-"
+        ],
+        "esmaabikoolitus":[
+            "Eesti Punane Rist MTÜ - 2022"
+        ],
+        "keeleoskus":[
+            "Eesti keel - C2",
+            "Inglise keel - C1",
+            "Vene keel - A2"
+        ],
+        "Huvialad":[
+            "CAD disain",
+            "3D printimine",
+            "Triatlon"
+        ]
+    }
+}

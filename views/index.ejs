@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Curriculum Vitae</h1>
+
+            <p class="author"> <%= CV.author_name %></p>
+
+
+
+            <div class="image-container">
+                <div class="profile-picture">
+                    <img src="images/3.jpg" alt="profile picture">
+                </div>
+            </div>
+
+
+            <h2 class="main-title">Andmed</h2>
+            <ul class="kontaktandmed">
+                <% CV.andmed_list.forEach(andmed=> { %>
+                    <li>
+                        <%= andmed %>
+                    </li>
+                <% }) %>
+            </ul>
+        </header>
+
+        <section class="main">
+            <div class="lühitutvustus">
+                <h2 class="main-title">Lühitutvustus</h2>
+                <p class="tutvustuse tekst">
+                    <%= CV.tutvustus_text %>
+                </p>
+            </div>
+            <div class="haridus-töökogemus">
+                <h2 class="main-title">Haridus ja töökogemus</h2>
+
+                <div class="haridus">
+                    <h3 class="secondary-title">Haridus</h3>
+                    <ul class="haridus-list">
+                        
+                        <% CV.haridus_ja_töökogemus.haridus.forEach(haridus=> { %>
+                            <li>
+                                <%= haridus %>
+                            </li>
+                        <% }) %>
+                    </ul>
+                </div>
+
+                <div class="töökogemus">
+                    <h3 class="secondary-title">Töökogemus</h3>
+                    <ul class="töökogemus-list">
+                        <% CV.haridus_ja_töökogemus.töökogemus.forEach(töökogemus=> { %>
+                            <li>
+                                <%= töökogemus %>
+                            </li>
+                        <% }) %>
+                    </ul>
+                </div>
+
+            </div>
+            <div class="lisakvalifikatsioonid">
+                <h2 class="main-title">Lisakvalifikatsioonid</h2>
+                <ul class="lisakvalifikatsioonid-list">
+                    <li>
+                        <h3 class="lisakvalifikatsioonid-list-element-title">Juhiload</h3>
+                        <ul class="lisakvalifikatsioonid-list-element-text">
+                            <% CV.lisakvalifikatsioonid.juhiload.forEach(juhiload=> { %>
+                                <li>
+                                    <%= juhiload %>
+                                </li>
+                            <% }) %>
+                        </ul>
+                    </li>
+                    <li>
+                        <h3 class="lisakvalifikatsioonids-list-element-title">Esmaabikoolitus</h3>
+                        <ul class="lisakvalifikatsioonid-list-element-text">
+                            <% CV.lisakvalifikatsioonid.esmaabikoolitus.forEach(esmaabikoolitus=> { %>
+                                <li>
+                                    <%= esmaabikoolitus %>
+                                </li>
+                            <% }) %>
+                        </ul>
+                    </li>
+                    <li>
+                        <h3 class="lisakvalifikatsioonid-list-element-title">Keeleoskus</h3>
+                        <ul class="lisakvalifikatsioonid-list-element-text">
+                            <% CV.lisakvalifikatsioonid.keeleoskus.forEach(keeleoskus=> { %>
+                                <li>
+                                    <%= keeleoskus %>
+                                </li>
+                            <% }) %>
+                        </ul>
+                    </li>
+                    <li>
+                        <h3 class="lisakvalifikatsioonid-list-element-title">Huvialad</h3>
+                        <ul class="lisakvalifikatsioonid-list-element-text">
+                            <% CV.lisakvalifikatsioonid.Huvialad.forEach(Huvialad=> { %>
+                                <li>
+                                    <%= Huvialad %>
+                                </li>
+                            <% }) %>
+                        </ul>
+                    </li>
+                    
+                </ul>
+
+            </div>
+            
+        </section>
+
+       
+
+    </div>
+    
+    <script src="app.js"></script>
+    <script src="profile.js"></script>
+</body>
+</html>
